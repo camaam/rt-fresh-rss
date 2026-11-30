@@ -4,7 +4,17 @@
   <title>RT Certified Fresh - Newest In Theaters</title>
   <description></description>
   <link>https://www.rottentomatoes.com/browse/movies_in_theaters/critics:certified_fresh~sort:newest</link>
-  <lastBuildDate>Sun, 29 Nov 2026 20:07:13 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 07:01:09 GMT</lastBuildDate>
+  <item>
+    <title><![CDATA[ Ray Gunn (2026) ]]></title>
+    <link>https://www.rottentomatoes.com/m/ray_gunn</link>
+    <guid isPermaLink="false">Ray Gunn (2026)</guid>
+  </item>
+  <item>
+    <title><![CDATA[ Tender Loving Care (2026) ]]></title>
+    <link>https://www.rottentomatoes.com/m/tender_loving_care_2026</link>
+    <guid isPermaLink="false">Tender Loving Care (2026)</guid>
+  </item>
   <item>
     <title><![CDATA[ The Further Mis-Adventures of Cliff Booth (2026) ]]></title>
     <link>https://www.rottentomatoes.com/m/the_further_mis-adventures_of_cliff_booth</link>
@@ -36,14 +46,14 @@
     <guid isPermaLink="false">Paper Tiger (2026)</guid>
   </item>
   <item>
-    <title><![CDATA[ Josephine (2026) ]]></title>
-    <link>https://www.rottentomatoes.com/m/josephine</link>
-    <guid isPermaLink="false">Josephine (2026)</guid>
-  </item>
-  <item>
     <title><![CDATA[ Elsinore (2026) ]]></title>
     <link>https://www.rottentomatoes.com/m/elsinore</link>
     <guid isPermaLink="false">Elsinore (2026)</guid>
+  </item>
+  <item>
+    <title><![CDATA[ Josephine (2026) ]]></title>
+    <link>https://www.rottentomatoes.com/m/josephine</link>
+    <guid isPermaLink="false">Josephine (2026)</guid>
   </item>
   <item>
     <title><![CDATA[ Minotaur (2026) ]]></title>
@@ -106,11 +116,6 @@
     <guid isPermaLink="false">Once Upon a Time in Harlem (2026)</guid>
   </item>
   <item>
-    <title><![CDATA[ Sense and Sensibility (2026) ]]></title>
-    <link>https://www.rottentomatoes.com/m/sense_and_sensibility_2026</link>
-    <guid isPermaLink="false">Sense and Sensibility (2026)</guid>
-  </item>
-  <item>
     <title><![CDATA[ Whalefall (2026) ]]></title>
     <link>https://www.rottentomatoes.com/m/whalefall</link>
     <guid isPermaLink="false">Whalefall (2026)</guid>
@@ -119,21 +124,6 @@
     <title><![CDATA[ Atonement (2026) ]]></title>
     <link>https://www.rottentomatoes.com/m/atonement_2026</link>
     <guid isPermaLink="false">Atonement (2026)</guid>
-  </item>
-  <item>
-    <title><![CDATA[ NAZA (2026) ]]></title>
-    <link>https://www.rottentomatoes.com/m/naza</link>
-    <guid isPermaLink="false">NAZA (2026)</guid>
-  </item>
-  <item>
-    <title><![CDATA[ Heart of the Beast (2026) ]]></title>
-    <link>https://www.rottentomatoes.com/m/heart_of_the_beast</link>
-    <guid isPermaLink="false">Heart of the Beast (2026)</guid>
-  </item>
-  <item>
-    <title><![CDATA[ Resident Evil (2026) ]]></title>
-    <link>https://www.rottentomatoes.com/m/resident_evil_2026</link>
-    <guid isPermaLink="false">Resident Evil (2026)</guid>
   </item>
 </channel>
 </rss>
