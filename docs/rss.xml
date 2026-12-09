@@ -4,7 +4,12 @@
   <title>RT Certified Fresh - Newest In Theaters</title>
   <description></description>
   <link>https://www.rottentomatoes.com/browse/movies_in_theaters/critics:certified_fresh~sort:newest</link>
-  <lastBuildDate>Tue, 08 Dec 2026 17:52:10 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 03:26:26 GMT</lastBuildDate>
+  <item>
+    <title><![CDATA[ The Debut (2026) ]]></title>
+    <link>https://www.rottentomatoes.com/m/the_debut_2026</link>
+    <guid isPermaLink="false">The Debut (2026)</guid>
+  </item>
   <item>
     <title><![CDATA[ Ink (2026) ]]></title>
     <link>https://www.rottentomatoes.com/m/ink_2026</link>
@@ -94,11 +99,6 @@
     <title><![CDATA[ Everest: The Other Side (2026) ]]></title>
     <link>https://www.rottentomatoes.com/m/everest_the_other_side_2026</link>
     <guid isPermaLink="false">Everest: The Other Side (2026)</guid>
-  </item>
-  <item>
-    <title><![CDATA[ Clayface (2026) ]]></title>
-    <link>https://www.rottentomatoes.com/m/clayface</link>
-    <guid isPermaLink="false">Clayface (2026)</guid>
   </item>
 </channel>
 </rss>
